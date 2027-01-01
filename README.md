@@ -19,3 +19,27 @@ Machine Learning (ML), Semantic Column Mapping, Anomaly Detection, Duplicate Det
 ## Development Workflow
 
 Team members work on separate branches and submit Pull Requests for review before merging changes into the main branch.
+
+## Running with Docker
+
+### Prerequisites
+- Docker Desktop installed and running.
+
+### Start the application
+
+Run this command from the project root:
+
+
+docker compose up --build
+
+
+### Access the application
+- Frontend: http://localhost:5173
+- Backend: http://localhost:8080
+- PostgreSQL: localhost:5432
+
+### Stop the application
+
+
+docker compose down
+
