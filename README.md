@@ -16,3 +16,6 @@ monitor programme performance. The main objective is to reduce manual efforts, i
 and make programme reporting faster and more reliable. 
 Keywords: Programme Data Management, Data Ingestion, Data Validation, Artificial Intelligence (AI), 
 Machine Learning (ML), Semantic Column Mapping, Anomaly Detection, Duplicate Detection. 
+## Development Workflow
+
+Team members work on separate branches and submit Pull Requests for review before merging changes into the main branch.
